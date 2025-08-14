@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.env
+rvf.db
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# Playwright
+playwright/.cache/
+
+# Data
+data/*.json
